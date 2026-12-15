@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.9
+
+- The VS Code extension now requires VS Code 1.91 or newer (previously 1.75), as required by `vscode-languageclient` 12.
+- Update the language server and client libraries to `vscode-languageserver` 11 and `vscode-languageclient` 12, along with other dependency updates.
+- Fix all open Dependabot security alerts (`cross-spawn`, `glob`, `minimatch`). The affected `cross-spawn` and `glob` versions were only used by development tooling and were not part of the published extension, npm package or standalone binaries.
+- Pin GitHub Actions to commit SHAs.
+
 ## 0.3.6
 
 - Add document and range formatting, with optional formatting of embedded HTML/XML documentation.
