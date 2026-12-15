@@ -7,6 +7,13 @@
 - Fix all open Dependabot security alerts (`cross-spawn`, `glob`, `minimatch`). The affected `cross-spawn` and `glob` versions were only used by development tooling and were not part of the published extension, npm package or standalone binaries.
 - Pin GitHub Actions to commit SHAs.
 
+## 0.3.8
+
+- Fix Go to Definition for modifier names: it now resolves the modified component's type, including inherited, nested and qualified modifiers, aliases and instance redeclarations, instead of falling back to unrelated declarations with the same name. Unsaved edits are taken into account.
+- Run the OMEdit GUI navigation tests against the server under review in CI, alongside the existing OMEdit Qt client compatibility job.
+- Releases are now started manually from the **Release** GitHub Actions workflow instead of by pushing a tag. See "Releasing" in the README.
+- Update root development dependencies while keeping TypeScript on 6.0.x, which typescript-eslint supports.
+
 ## 0.3.6
 
 - Add document and range formatting, with optional formatting of embedded HTML/XML documentation.
