@@ -14,6 +14,12 @@
 - Releases are now started manually from the **Release** GitHub Actions workflow instead of by pushing a tag. See "Releasing" in the README.
 - Update root development dependencies while keeping TypeScript on 6.0.x, which typescript-eslint supports.
 
+## 0.3.7
+
+- Add Go to Type Definition: from a component such as `FirstOrder filter;`, invoking it on `filter` opens `FirstOrder`. Built-in types such as `Real` have no source destination.
+- Add Go to Implementation, which uses the same targets as Go to Definition, including model and function bodies. It does not list concrete subclasses of partial classes.
+- Update `vscode-languageserver` and `vscode-languageclient` to 10.1.2, and `brace-expansion` to 5.0.12.
+
 ## 0.3.6
 
 - Add document and range formatting, with optional formatting of embedded HTML/XML documentation.
