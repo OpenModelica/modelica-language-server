@@ -23,7 +23,7 @@
   "icon": "images/Modelica_Language_margin.jpg",
   "bugs": "https://github.com/OpenModelica/modelica-language-server/issues",
   "engines": {
-    "vscode": "^1.75.0"
+    "vscode": "^1.91.0"
   },
   "activationEvents": [
     "onLanguage:modelica"
@@ -111,17 +111,19 @@
   },
   "overrides": {
     "diff": "^9.0.0",
-    "serialize-javascript": "^7.0.5"
+    "serialize-javascript": "^7.0.5",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^26.6.6",
-    "@typescript-eslint/eslint-plugin": "^8.72.1",
-    "@typescript-eslint/parser": "^8.60.1",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
     "mocha": "^12.0.3",
     "run-script-os": "^1.1.6",
     "ts-node": "^10.9.2",
